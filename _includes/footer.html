@@ -3,7 +3,7 @@
     <div class="bio-block">
       <h3>About Me</h3>
       <p>Hi, I'm Mark. I'm a highly experienced freelancer and consultant with significant experience solving technical problems with whatever tools suit the work to be done, with a particular focus on algorithmically complex backend systems and end-to-end correctness via types (from HTTP to database) and generative testing.</p>
-      <p>If that sounds like it could be useful to you, get in touch at <a href="mailto:mark@lambdamechanic.com">mark@lambdamechanic.com</a>. For more detail see <a href="/resume">my resume</a> and my <a href="https://github.com/{% if site.author.github %}{{ site.author.github }}{% else %}markwotton{% endif %}">GitHub</a>.</p>
+      <p>If that sounds like it could be useful to you, get in touch at <a href="mailto:mark@lambdamechanic.com">mark@lambdamechanic.com</a>. For more detail see <a href="{{ site.resume_url }}">my resume</a> and my <a href="https://github.com/{% if site.author.github %}{{ site.author.github }}{% else %}markwotton{% endif %}">GitHub</a>.</p>
     </div>
     <div class="footer-bottom">
       <div class="copyright">
@@ -26,7 +26,7 @@
             <span class="sr-only">GitHub</span>
           </a>
         {% endif %}
-        <a href="/resume">
+        <a href="{{ site.resume_url }}">
           <i class="fas fa-file" aria-hidden="true"></i>
           <span class="sr-only">Resume</span>
         </a>

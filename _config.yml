@@ -40,6 +40,7 @@ plugins:
 # Finally if you are pushing to a GitHub project page, include the project name at the end.
 #
 production_url : https://shimweasel.com
+resume_url: https://lambdamechanic.com/resume/
 
 # All Jekyll-Bootstrap specific configurations are namespaced into this hash
 #
